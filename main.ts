@@ -9,7 +9,8 @@ const LIMIT = 180;
 const CANDIDATES: string[] = [
   // mayu: black garlic oil, the Kumamoto ramen-shop finish
   // Pass 2: slow-fry is the real mayu technique; Kumamoto names the source; sound, colour, aroma, taste, texture all present.
-  "Slow-fry minced garlic in sesame oil until jet-black, then hiss that smoky, bittersweet mayu over the broth and every springy slurp tastes like a Kumamoto ramen bar.",
+  // Review fix: neutral oil takes the char, sesame oil only as a finish (it burns bitter); named quantity.
+  "Black garlic mayu: char 4 sliced cloves in neutral oil, finish with sesame oil, and hiss it over piping-hot broth for smoky aroma, bittersweet bite and springy, glossy noodles.",
   // bloom the seasoning packet in fat before adding water
   "Toast the seasoning packet in sizzling butter with a crushed garlic clove before the water goes in, and the broth turns nutty, deep amber and twice as savory.",
   // miso-butter finish
